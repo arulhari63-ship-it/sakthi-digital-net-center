@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakthi Digital Net Center | All Your Needs Under One Roof</title>
+    <meta name="description" content="Sakthi Digital Net Center - Government Online Services, Xerox, Typing, Education Support, Travel Booking & More. Fast, Affordable & Reliable Digital Services.">
+    <meta name="keywords" content="Sakthi Digital Net Center, Aadhaar, PAN Card, MSME, FSSAI, Xerox, Typing, Travel Booking, Government Services">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0a1628',
+                        secondary: '#0f2744',
+                        accent: '#f59e0b',
+                        accent2: '#ea580c',
+                        gold: '#fbbf24',
+                        blue1: '#1e40af',
+                        green1: '#059669',
+                        purple1: '#7c3aed',
+                        orange1: '#ea580c',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        tamil: ['Noto Sans Tamil', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        .tamil {
+            font-family: 'Noto Sans Tamil', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #0a1628 0%, #0f2744 50%, #1a365d 100%);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0a1628 0%, #1e3a5f 40%, #0f2744 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .service-item {
+            transition: all 0.2s ease;
+        }
+        .service-item:hover {
+            background: rgba(251, 191, 36, 0.1);
+            padding-left: 8px;
+        }
+        .floating-whatsapp {
+            animation: pulse-whatsapp 2s infinite;
+        }
+        @keyframes pulse-whatsapp {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .glow-text {
+            text-shadow: 0 0 20px rgba(251, 191, 36, 0.5);
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #f59e0b, #ea580c);
+            margin: 12px auto 0;
+            border-radius: 2px;
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background: #f59e0b;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .badge-hot {
+            animation: blink 1.5s infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+        }
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="bg-primary text-white">
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-primary/95 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 md:w-14 md:h-14 rounded-full bg-gradient-to-br from-blue-500 to-orange-500 flex items-center justify-center shadow-lg">
+                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white flex items-center justify-center">
+                            <span class="text-xl md:text-2xl font-extrabold bg-gradient-to-r from-blue-600 to-orange-500 bg-clip-text text-transparent">SD</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h1 class="text-lg md:text-xl font-bold leading-tight">
+                            <span class="text-white">SAKTHI</span>
+                            <span class="text-accent"> DIGITAL</span>
+                        </h1>
+                        <p class="text-xs text-gray-300 -mt-1">NET CENTER</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="#home" class="nav-link text-sm font-medium hover:text-accent transition">Home</a>
+                    <a href="#services" class="nav-link text-sm font-medium hover:text-accent transition">Services</a>
+                    <a href="#why-us" class="nav-link text-sm font-medium hover:text-accent transition">Why Us</a>
+                    <a href="#contact" class="nav-link text-sm font-medium hover:text-accent transition">Contact</a>
+                </div>
+
+                <!-- Contact Buttons -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="https://wa.me/917845456866" target="_blank" class="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full text-sm font-semibold transition shadow-lg">
+                        <i class="fab fa-whatsapp text-lg"></i>
+                        <span>78454 56866</span>
+                    </a>
+                    <a href="tel:9360765048" class="flex items-center gap-2 bg-accent hover:bg-accent2 text-white px-4 py-2 rounded-full text-sm font-semibold transition shadow-lg">
+                        <i class="fas fa-phone"></i>
+                        <span>93607 65048</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menuBtn" class="lg:hidden text-white text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu fixed top-16 right-0 w-72 h-screen bg-secondary border-l border-white/10 p-6 lg:hidden z-40">
+            <div class="flex flex-col gap-6">
+                <a href="#home" class="text-lg font-medium hover:text-accent transition mobile-link">Home</a>
+                <a href="#services" class="text-lg font-medium hover:text-accent transition mobile-link">Services</a>
+                <a href="#why-us" class="text-lg font-medium hover:text-accent transition mobile-link">Why Us</a>
+                <a href="#contact" class="text-lg font-medium hover:text-accent transition mobile-link">Contact</a>
+                <hr class="border-white/20">
+                <a href="https://wa.me/917845456866" target="_blank" class="flex items-center gap-3 bg-green-500 text-white px-4 py-3 rounded-xl font-semibold">
+                    <i class="fab fa-whatsapp text-xl"></i> WhatsApp: 78454 56866
+                </a>
+                <a href="tel:9360765048" class="flex items-center gap-3 bg-accent text-white px-4 py-3 rounded-xl font-semibold">
+                    <i class="fas fa-phone"></i> Call: 93607 65048
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center pt-20 relative overflow-hidden">
+        <!-- Decorative elements -->
+        <div class="absolute top-20 right-10 w-72 h-72 bg-accent/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-accent/20 border border-accent/40 text-accent px-4 py-1.5 rounded-full text-sm font-medium mb-6">
+                        <i class="fas fa-star"></i>
+                        <span class="tamil">உங்கள் தேவைகள் அனைத்தும் ஒரே இடத்தில்...</span>
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight mb-4">
+                        <span class="text-white">SAKTHI</span><br>
+                        <span class="bg-gradient-to-r from-accent via-gold to-orange-400 bg-clip-text text-transparent glow-text">DIGITAL NET CENTER</span>
+                    </h1>
+                    
+                    <p class="text-xl md:text-2xl text-gray-300 mb-2 font-medium">Your Success, Our Service...</p>
+                    <p class="text-gray-400 mb-8 max-w-lg mx-auto lg:mx-0">
+                        Government Services • Xerox & Printing • Typing • Education Support • Travel Booking — Everything under one roof with fast, accurate & affordable service.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20help%20with%20services%20from%20Sakthi%20Digital%20Net%20Center" 
+                           target="_blank"
+                           class="flex items-center justify-center gap-3 bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full text-lg font-bold transition shadow-xl hover:shadow-green-500/30">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                            Chat on WhatsApp
+                        </a>
+                        <a href="tel:9360765048" 
+                           class="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white px-8 py-4 rounded-full text-lg font-bold transition">
+                            <i class="fas fa-phone"></i>
+                            Call Now
+                        </a>
+                    </div>
+
+                    <!-- Quick Stats -->
+                    <div class="grid grid-cols-3 gap-4 mt-12 max-w-md mx-auto lg:mx-0">
+                        <div class="text-center">
+                            <div class="text-2xl md:text-3xl font-bold text-accent">100%</div>
+                            <div class="text-xs text-gray-400">Accurate</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl md:text-3xl font-bold text-accent">Fast</div>
+                            <div class="text-xs text-gray-400">Service</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl md:text-3xl font-bold text-accent">Low</div>
+                            <div class="text-xs text-gray-400">Price</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right - Service Categories Preview -->
+                <div class="hidden lg:grid grid-cols-2 gap-4">
+                    <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-5 card-hover">
+                        <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center mb-3">
+                            <i class="fas fa-landmark text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg mb-1">Govt Services</h3>
+                        <p class="text-sm text-gray-400">Aadhaar, PAN, Passport & more</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-5 card-hover mt-8">
+                        <div class="w-12 h-12 bg-purple-600 rounded-xl flex items-center justify-center mb-3">
+                            <i class="fas fa-briefcase text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg mb-1">Business Reg.</h3>
+                        <p class="text-sm text-gray-400">MSME, FSSAI, LLR & more</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-5 card-hover">
+                        <div class="w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center mb-3">
+                            <i class="fas fa-print text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg mb-1">Xerox & Print</h3>
+                        <p class="text-sm text-gray-400">Colour, Binding, Lamination</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-5 card-hover mt-8">
+                        <div class="w-12 h-12 bg-orange-600 rounded-xl flex items-center justify-center mb-3">
+                            <i class="fas fa-plane text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg mb-1">Travel Booking</h3>
+                        <p class="text-sm text-gray-400">Bus, Flight & E-Sevai</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section id="services" class="py-16 md:py-24 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <h2 class="text-3xl md:text-4xl font-bold section-title">Our Services</h2>
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto">Complete digital solutions for all your government, business, education and travel needs</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+
+                <!-- 1. GOVT ONLINE SERVICES -->
+                <div class="bg-primary rounded-2xl overflow-hidden border border-white/10 card-hover">
+                    <div class="bg-gradient-to-r from-blue-700 to-blue-500 px-6 py-4 flex items-center gap-3">
+                        <i class="fas fa-landmark text-2xl"></i>
+                        <h3 class="text-lg font-bold">GOVT ONLINE SERVICES</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Aadhaar Card</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> PAN Card</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Passport Apply</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Voter ID</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Ration Card <span class="ml-1 text-[10px] bg-red-500 text-white px-1.5 py-0.5 rounded font-bold">NEW</span></li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Name Add / Removal</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> TN Smart Card</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Nativity Certificate</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Income Certificate</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Community Certificate</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Police Online Complaint</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> All Govt Exam Apply</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2. BUSINESS & REGISTRATION -->
+                <div class="bg-primary rounded-2xl overflow-hidden border border-white/10 card-hover">
+                    <div class="bg-gradient-to-r from-pink-600 to-purple-600 px-6 py-4 flex items-center gap-3">
+                        <i class="fas fa-briefcase text-2xl"></i>
+                        <h3 class="text-lg font-bold">BUSINESS & REGISTRATION</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> MSME Registration</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> FSSAI Registration</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> LLR (Driving Licence)</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Employment Registration</li>
+                        </ul>
+                        <div class="mt-6 p-4 bg-white/5 rounded-xl text-center">
+                            <p class="text-accent font-semibold text-sm">Grow Your Business Online</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. XEROX & PRINT OUT -->
+                <div class="bg-primary rounded-2xl overflow-hidden border border-white/10 card-hover">
+                    <div class="bg-gradient-to-r from-green-600 to-emerald-500 px-6 py-4 flex items-center gap-3">
+                        <i class="fas fa-print text-2xl"></i>
+                        <h3 class="text-lg font-bold">XEROX & PRINT OUT</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> B/W & Colour Print Out</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Xerox (Single & Double Side)</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Scan – PDF / Email</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Lamination</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Spiral Binding</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Project Binding</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Rubber Stamp</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Quotation / Invoice / Bill</li>
+                        </ul>
+                        <div class="mt-4 text-center">
+                            <span class="text-xs bg-green-500/20 text-green-400 px-3 py-1 rounded-full font-medium">Fast & Clear Print</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. TYPING & DOCUMENTS -->
+                <div class="bg-primary rounded-2xl overflow-hidden border border-white/10 card-hover">
+                    <div class="bg-gradient-to-r from-orange-600 to-amber-500 px-6 py-4 flex items-center gap-3">
+                        <i class="fas fa-keyboard text-2xl"></i>
+                        <h3 class="text-lg font-bold">TYPING & DOCUMENTS</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Tamil & English Typing</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Documents Preparation</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Patta / Chitta Apply</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> PF Amount Claim</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Resume Preparation <span class="ml-1 text-[10px] bg-red-500 text-white px-1.5 py-0.5 rounded font-bold badge-hot">HOT</span></li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Application Letter</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Invitation, Biodata etc.</li>
+                        </ul>
+                        <div class="mt-4 text-center">
+                            <span class="text-xs bg-orange-500/20 text-orange-400 px-3 py-1 rounded-full font-medium">Accurate & Fast</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. EDUCATION & SUPPORT -->
+                <div class="bg-primary rounded-2xl overflow-hidden border border-white/10 card-hover">
+                    <div class="bg-gradient-to-r from-indigo-600 to-blue-500 px-6 py-4 flex items-center gap-3">
+                        <i class="fas fa-graduation-cap text-2xl"></i>
+                        <h3 class="text-lg font-bold">EDUCATION & SUPPORT</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> School & College Admissions Apply</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> School & College Projects <span class="ml-1 text-[10px] bg-red-500 text-white px-1.5 py-0.5 rounded font-bold badge-hot">HOT</span></li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> MS Word, PowerPoint, Excel Projects</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Assignment / Notes</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Guidance for Students</li>
+                        </ul>
+                        <div class="mt-4 text-center">
+                            <span class="text-xs bg-blue-500/20 text-blue-400 px-3 py-1 rounded-full font-medium">Learn • Practice • Achieve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. TRAVEL & OTHER SERVICES -->
+                <div class="bg-primary rounded-2xl overflow-hidden border border-white/10 card-hover">
+                    <div class="bg-gradient-to-r from-violet-600 to-purple-500 px-6 py-4 flex items-center gap-3">
+                        <i class="fas fa-plane-departure text-2xl"></i>
+                        <h3 class="text-lg font-bold">TRAVEL & OTHER SERVICES</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Bus Ticket Booking</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Flight Ticket Booking <span class="ml-1 text-[10px] bg-red-500 text-white px-1.5 py-0.5 rounded font-bold badge-hot">HOT</span></li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> E-Sevai Services</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> Audio Recording</li>
+                            <li class="service-item flex items-center gap-2"><i class="fas fa-check-circle text-green-400"></i> All Online Application</li>
+                        </ul>
+                        <div class="mt-4 text-center">
+                            <span class="text-xs bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full font-medium">Travel Easy • Save Time</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section id="why-us" class="py-16 md:py-24 gradient-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <h2 class="text-3xl md:text-4xl font-bold section-title">Why Choose Us?</h2>
+                <p class="text-gray-400 mt-4 tamil text-lg">வேகமாக • நம்பகமான • தரமான சேவை</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 mx-auto bg-blue-500/20 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-bolt text-3xl text-blue-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Fast Service</h3>
+                    <p class="text-gray-400 text-sm">Quick processing for all your government and digital needs</p>
+                </div>
+                <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 mx-auto bg-green-500/20 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-rupee-sign text-3xl text-green-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Low Price</h3>
+                    <p class="text-gray-400 text-sm">Affordable rates without compromising on quality</p>
+                </div>
+                <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 mx-auto bg-yellow-500/20 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-bullseye text-3xl text-yellow-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">100% Accurate</h3>
+                    <p class="text-gray-400 text-sm">Error-free documentation and application support</p>
+                </div>
+                <div class="bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 mx-auto bg-purple-500/20 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-handshake text-3xl text-purple-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Customer Satisfaction</h3>
+                    <p class="text-gray-400 text-sm">Friendly service and complete support till the end</p>
+                </div>
+            </div>
+
+            <!-- Trust Badges -->
+            <div class="mt-12 flex flex-wrap justify-center gap-4 text-sm">
+                <span class="bg-white/10 px-5 py-2 rounded-full flex items-center gap-2"><i class="fas fa-thumbs-up text-accent"></i> Simple</span>
+                <span class="bg-white/10 px-5 py-2 rounded-full flex items-center gap-2"><i class="fas fa-shield-alt text-green-400"></i> Safe</span>
+                <span class="bg-white/10 px-5 py-2 rounded-full flex items-center gap-2"><i class="fas fa-tachometer-alt text-blue-400"></i> Fast</span>
+                <span class="bg-white/10 px-5 py-2 rounded-full flex items-center gap-2"><i class="fas fa-check-double text-purple-400"></i> Reliable</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA BANNER ========== -->
+    <section class="py-12 bg-gradient-to-r from-accent to-orange-600">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h2 class="text-2xl md:text-4xl font-extrabold text-white mb-3">ALL YOUR NEEDS UNDER ONE ROOF</h2>
+            <p class="text-white/90 text-lg mb-6">Visit us today — We are always here for you!</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/917845456866" target="_blank" class="inline-flex items-center justify-center gap-2 bg-white text-orange-600 px-8 py-3 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-lg">
+                    <i class="fab fa-whatsapp text-xl text-green-500"></i> WhatsApp Now
+                </a>
+                <a href="tel:9360765048" class="inline-flex items-center justify-center gap-2 bg-primary text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-secondary transition shadow-lg">
+                    <i class="fas fa-phone"></i> Call: 93607 65048
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="py-16 md:py-24 bg-secondary">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold section-title mb-4">Contact Us</h2>
+            <p class="text-gray-400 mb-10">Get in touch for any service — We're ready to help!</p>
+
+            <div class="grid sm:grid-cols-2 gap-6 mb-10">
+                <a href="https://wa.me/917845456866" target="_blank" class="bg-primary border border-white/10 rounded-2xl p-8 card-hover group">
+                    <div class="w-16 h-16 mx-auto bg-green-500 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                        <i class="fab fa-whatsapp text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">WhatsApp</h3>
+                    <p class="text-2xl font-bold text-green-400">78454 56866</p>
+                    <p class="text-sm text-gray-400 mt-2">Chat with us instantly</p>
+                </a>
+                <a href="tel:9360765048" class="bg-primary border border-white/10 rounded-2xl p-8 card-hover group">
+                    <div class="w-16 h-16 mx-auto bg-accent rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                        <i class="fas fa-phone text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Phone Call</h3>
+                    <p class="text-2xl font-bold text-accent">93607 65048</p>
+                    <p class="text-sm text-gray-400 mt-2">Call us anytime</p>
+                </a>
+            </div>
+
+            <div class="bg-primary border border-white/10 rounded-2xl p-8">
+                <h3 class="text-xl font-bold mb-4 flex items-center justify-center gap-2">
+                    <i class="fas fa-map-marker-alt text-accent"></i> Visit Our Center
+                </h3>
+                <p class="text-gray-300 mb-2">Sakthi Digital Net Center</p>
+                <p class="text-gray-400 text-sm">(Please share your full address if you want it displayed here)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-primary border-t border-white/10 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-br from-blue-500 to-orange-500 flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+                            <span class="text-lg font-extrabold bg-gradient-to-r from-blue-600 to-orange-500 bg-clip-text text-transparent">SD</span>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="font-bold">Sakthi Digital Net Center</p>
+                        <p class="text-xs text-gray-400">Your Digital Partner</p>
+                    </div>
+                </div>
+                <p class="text-gray-400 text-sm text-center">
+                    © 2026 Sakthi Digital Net Center. All Rights Reserved.
+                </p>
+                <div class="flex gap-4">
+                    <a href="https://wa.me/917845456866" target="_blank" class="w-10 h-10 bg-green-500/20 hover:bg-green-500 rounded-full flex items-center justify-center transition">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="tel:9360765048" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-full flex items-center justify-center transition">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20help%20with%20services%20from%20Sakthi%20Digital%20Net%20Center" 
+       target="_blank"
+       class="fixed bottom-6 right-6 z-50 floating-whatsapp w-16 h-16 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center shadow-2xl transition hover:scale-110">
+        <i class="fab fa-whatsapp text-3xl text-white"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            const icon = menuBtn.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                const icon = menuBtn.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            });
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+                mobileMenu.classList.remove('active');
+                const icon = menuBtn.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            }
+        });
+    </script>
+</body>
+</html>

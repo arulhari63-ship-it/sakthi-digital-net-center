@@ -271,6 +271,10 @@
                             <div class="text-2xl sm:text-3xl font-bold text-accent">Low</div>
                             <div class="text-xs text-gray-500 font-medium uppercase tracking-wider mt-1">Price</div>
                         </div>
+                        <div>
+                            <div id="visitorCount" class="text-2xl sm:text-3xl font-bold text-accent">0</div>
+                            <div class="text-xs text-gray-500 font-medium uppercase tracking-wider mt-1">Visitors</div>
+                        </div>
                     </div>
                 </div>
                 
@@ -566,14 +570,25 @@
             <div class="glass rounded-2xl overflow-hidden shadow-2xl border border-white/10">
                 <div class="relative w-full" style="padding-top: 56.25%;">
                     <video 
+                        id="businessVideo"
                         class="absolute inset-0 w-full h-full object-cover"
                         controls
-                        preload="metadata"
+                        controlsList="nodownload noplaybackrate"
+                        disablePictureInPicture
+                        preload="auto"
                         playsinline
-                        poster="">
+                        loop>
                         <source src="business.mp4.mp4" type="video/mp4">
                         Your browser does not support the video tag.
                     </video>
+
+                    <!-- Tap for Sound Overlay -->
+                    <div id="soundOverlay" class="absolute inset-0 z-10 flex items-center justify-center bg-black/50 cursor-pointer transition-opacity duration-300">
+                        <button id="unmuteBtn" class="flex flex-col items-center gap-3 bg-accent hover:bg-accent-light text-brand-950 font-bold px-8 py-5 rounded-2xl shadow-2xl transition transform hover:scale-105">
+                            <i class="fas fa-volume-up text-3xl"></i>
+                            <span class="text-base">Tap for Sound</span>
+                        </button>
+                    </div>
                 </div>
             </div>
 
@@ -686,6 +701,7 @@
     </a>
 
     <script>
+        // Mobile Menu
         const menuBtn = document.getElementById('menuBtn');
         const mobileMenu = document.getElementById('mobileMenu');
         const icon = menuBtn.querySelector('i');
@@ -711,6 +727,85 @@
                 icon.classList.remove('fa-times');
             }
         });
+
+        // Video: autoplay with sound attempt + Tap for Sound fallback
+        const video = document.getElementById('businessVideo');
+        const soundOverlay = document.getElementById('soundOverlay');
+        const unmuteBtn = document.getElementById('unmuteBtn');
+
+        if (video) {
+            // Disable right-click download
+            video.addEventListener('contextmenu', (e) => e.preventDefault());
+
+            // Try to autoplay WITH sound when section is visible
+            const tryPlayWithSound = () => {
+                video.muted = false;
+                const playPromise = video.play();
+                if (playPromise !== undefined) {
+                    playPromise.then(() => {
+                        // Success - playing with sound
+                        if (soundOverlay) soundOverlay.style.display = 'none';
+                    }).catch(() => {
+                        // Browser blocked sound autoplay - show Tap for Sound button
+                        video.muted = true;
+                        video.play().catch(() => {});
+                        if (soundOverlay) soundOverlay.style.display = 'flex';
+                    });
+                }
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        tryPlayWithSound();
+                    } else {
+                        video.pause();
+                    }
+                });
+            }, { threshold: 0.35 });
+
+            observer.observe(video);
+
+            // When user taps "Tap for Sound"
+            if (unmuteBtn) {
+                unmuteBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    video.muted = false;
+                    video.play().catch(() => {});
+                    if (soundOverlay) {
+                        soundOverlay.style.opacity = '0';
+                        setTimeout(() => { soundOverlay.style.display = 'none'; }, 300);
+                    }
+                });
+            }
+
+            // Also allow clicking anywhere on overlay
+            if (soundOverlay) {
+                soundOverlay.addEventListener('click', () => {
+                    video.muted = false;
+                    video.play().catch(() => {});
+                    soundOverlay.style.opacity = '0';
+                    setTimeout(() => { soundOverlay.style.display = 'none'; }, 300);
+                });
+            }
+        }
+
+        // Visitor Counter (CountAPI - free)
+        async function updateVisitorCount() {
+            try {
+                const res = await fetch('https://api.countapi.xyz/hit/sakthi-digital-net-center/visits');
+                const data = await res.json();
+                const el = document.getElementById('visitorCount');
+                if (el && data.value) {
+                    el.textContent = data.value.toLocaleString();
+                }
+            } catch (e) {
+                // Fallback if API fails
+                const el = document.getElementById('visitorCount');
+                if (el) el.textContent = '—';
+            }
+        }
+        updateVisitorCount();
     </script>
 </body>
 </html>

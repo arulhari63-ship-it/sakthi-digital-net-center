@@ -258,21 +258,21 @@
                         </a>
                     </div>
                     
-                    <div class="flex justify-center lg:justify-start gap-8 sm:gap-12">
-                        <div>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-6 sm:gap-10">
+                        <div class="text-center min-w-[70px]">
                             <div class="text-2xl sm:text-3xl font-bold text-accent">100%</div>
                             <div class="text-xs text-gray-500 font-medium uppercase tracking-wider mt-1">Accurate</div>
                         </div>
-                        <div>
+                        <div class="text-center min-w-[70px]">
                             <div class="text-2xl sm:text-3xl font-bold text-accent">Fast</div>
                             <div class="text-xs text-gray-500 font-medium uppercase tracking-wider mt-1">Service</div>
                         </div>
-                        <div>
+                        <div class="text-center min-w-[70px]">
                             <div class="text-2xl sm:text-3xl font-bold text-accent">Low</div>
                             <div class="text-xs text-gray-500 font-medium uppercase tracking-wider mt-1">Price</div>
                         </div>
-                        <div>
-                            <div id="visitorCount" class="text-2xl sm:text-3xl font-bold text-accent">0</div>
+                        <div class="text-center min-w-[70px]">
+                            <div id="visitorCount" class="text-2xl sm:text-3xl font-bold text-green-400">—</div>
                             <div class="text-xs text-gray-500 font-medium uppercase tracking-wider mt-1">Visitors</div>
                         </div>
                     </div>
@@ -793,11 +793,11 @@
         // Visitor Counter (CountAPI - free)
         async function updateVisitorCount() {
             try {
-                const res = await fetch('https://api.countapi.xyz/hit/sakthi-digital-net-center/visits');
+                const res = await fetch('https://countapi.mileshilliard.com/api/v1/hit/sakthi-digital-net-center-visits');
                 const data = await res.json();
                 const el = document.getElementById('visitorCount');
-                if (el && data.value) {
-                    el.textContent = data.value.toLocaleString();
+                if (el && data.value !== undefined) {
+                    el.textContent = Number(data.value).toLocaleString();
                 }
             } catch (e) {
                 // Fallback if API fails

@@ -1,524 +1,811 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SAKTHI DIGITAL NET CENTER | Cuddalore Digital Services</title>
-<meta name="description" content="SAKTHI DIGITAL NET CENTER, Cuddalore — Government services, certificates, Aadhaar, PAN, TNEB, printing, typing, student services, business registration, travel and digital support.">
-<meta name="theme-color" content="#07152b">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-<style>
-:root{
-  --navy:#07152b; --navy2:#0b1f3a; --blue:#1769e0; --blue2:#4f8ff7;
-  --cyan:#20b8d8; --green:#16a56a; --gold:#f4b740; --bg:#f5f8fc;
-  --text:#132238; --muted:#607087; --white:#fff; --border:#e5ebf3;
-  --shadow:0 18px 50px rgba(11,31,58,.10);
-  --radius:22px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:86px}
-body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
-.tamil{font-family:"Noto Sans Tamil",sans-serif}
-a{text-decoration:none;color:inherit}
-button,input{font:inherit}
-.container{width:min(1180px,calc(100% - 32px));margin:auto}
-.section{padding:92px 0}
-.section-head{text-align:center;max-width:720px;margin:0 auto 48px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.16em;margin-bottom:10px}
-.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 14px;font-weight:900;letter-spacing:-.04em}
-.section-head p{margin:0;color:var(--muted)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:14px;padding:13px 20px;font-weight:800;transition:.25s;cursor:pointer;border:1px solid transparent}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--blue);color:#fff;box-shadow:0 12px 25px rgba(23,105,224,.22)}
-.btn-green{background:var(--green);color:#fff;box-shadow:0 12px 25px rgba(22,165,106,.2)}
-.btn-light{background:#fff;color:var(--navy);border-color:#dce5f0}
-.btn-dark{background:var(--navy);color:#fff}
-.btn-gold{background:var(--gold);color:var(--navy)}
-.badge{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:999px;font-size:12px;font-weight:800}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
-.reveal.show{opacity:1;transform:none}
-
-/* Header */
-header{position:fixed;top:0;left:0;right:0;z-index:1000}
-.navbar{height:76px;background:rgba(7,21,43,.91);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.08)}
-.nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:11px;color:#fff}
-.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#2f7df4,#13b7d6);display:grid;place-items:center;font-weight:900;font-size:17px;box-shadow:0 10px 25px rgba(23,105,224,.3)}
-.brand strong{display:block;font-size:15px;letter-spacing:.02em}
-.brand small{display:block;color:#9fb0c8;font-size:9px;letter-spacing:.13em;font-weight:700}
-.nav-links{display:flex;gap:27px;color:#b9c6d7;font-size:14px;font-weight:700}
-.nav-links a{position:relative;padding:27px 0}
-.nav-links a:hover{color:#fff}
-.nav-actions{display:flex;gap:8px}
-.nav-actions .btn{padding:10px 14px;font-size:12px;border-radius:11px}
-.menu-btn{display:none;background:rgba(255,255,255,.08);border:0;color:#fff;width:42px;height:42px;border-radius:12px}
-.mobile-menu{display:none;background:rgba(7,21,43,.98);border-top:1px solid rgba(255,255,255,.08);padding:16px}
-.mobile-menu a{display:block;color:#dce6f3;padding:13px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,.06)}
-.mobile-menu.open{display:block}
-
-/* Hero */
-.hero{padding:145px 0 78px;background:
- radial-gradient(circle at 82% 22%,rgba(32,184,216,.18),transparent 30%),
- radial-gradient(circle at 12% 20%,rgba(79,143,247,.16),transparent 28%),
- linear-gradient(135deg,#061329,#0b2342 58%,#0a2946);color:#fff;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:58px;align-items:center}
-.hero .eyebrow{color:#7ec7ff;background:rgba(255,255,255,.07);padding:8px 12px;border-radius:999px;letter-spacing:.08em}
-.hero h1{font-size:clamp(42px,6vw,72px);line-height:.98;letter-spacing:-.055em;margin:16px 0 20px;font-weight:900}
-.hero h1 span{background:linear-gradient(90deg,#fff,#76c8ff);-webkit-background-clip:text;color:transparent}
-.hero-copy{color:#b8c7da;max-width:650px;font-size:17px}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0}
-.hero-points{display:flex;flex-wrap:wrap;gap:18px;color:#cbd7e7;font-size:12px;font-weight:700}
-.hero-points i{color:#45d29a;margin-right:6px}
-.hero-panel{position:relative}
-.dashboard{background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.28);backdrop-filter:blur(16px)}
-.dashboard-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
-.dashboard-top span{font-size:12px;color:#a9b9cc;font-weight:700}
-.status{color:#65e4ae;background:rgba(22,165,106,.13);padding:6px 9px;border-radius:999px;font-size:11px;font-weight:800}
-.service-mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.mini{padding:17px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.055);border-radius:18px}
-.mini i{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:rgba(79,143,247,.16);color:#7fc1ff;margin-bottom:11px}
-.mini b{font-size:14px;display:block}
-.mini small{font-size:11px;color:#91a4bb}
-.hero-location{margin-top:14px;padding:13px 15px;border-radius:15px;background:rgba(255,255,255,.06);font-size:12px;color:#b9c8da}
-.hero-location i{color:#55c6ff;margin-right:7px}
-
-/* Trust */
-.trust{background:#fff;border-bottom:1px solid var(--border)}
-.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
-.trust-item{padding:24px 18px;text-align:center;border-right:1px solid var(--border)}
-.trust-item:last-child{border-right:0}
-.trust-item i{color:var(--blue);font-size:20px;margin-bottom:7px}
-.trust-item b{display:block;font-size:17px}
-.trust-item span{font-size:11px;color:var(--muted);font-weight:700}
-
-/* Search + services */
-.services-wrap{background:var(--bg)}
-.search{max-width:650px;margin:0 auto 35px;position:relative}
-.search i{position:absolute;left:17px;top:50%;transform:translateY(-50%);color:#8b9ab0}
-.search input{width:100%;border:1px solid var(--border);border-radius:16px;padding:15px 18px 15px 46px;outline:none;background:#fff;box-shadow:0 8px 25px rgba(11,31,58,.05)}
-.search input:focus{border-color:#8ab8f7;box-shadow:0 0 0 4px rgba(23,105,224,.08)}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.service-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:25px;box-shadow:0 8px 28px rgba(11,31,58,.05);transition:.3s;display:flex;flex-direction:column}
-.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c8dcf7}
-.service-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:19px;margin-bottom:17px}
-.blue{background:#eaf3ff;color:#1769e0}.green{background:#e7f8f0;color:#11915d}.purple{background:#f0eaff;color:#7543d7}.gold{background:#fff5dc;color:#bd7d00}.cyan{background:#e4f8fb;color:#0a9bb9}.rose{background:#ffedf1;color:#d84668}
-.service-card h3{margin:0 0 8px;font-size:18px}
-.service-card p{color:var(--muted);font-size:13px;margin:0 0 16px}
-.service-list{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:0;padding:0;list-style:none;color:#43536a;font-size:12px;flex:1}
-.service-list li:before{content:"✓";color:var(--green);font-weight:900;margin-right:6px}
-.service-cta{margin-top:20px;padding-top:15px;border-top:1px solid var(--border);color:var(--blue);font-size:12px;font-weight:800}
-
-/* Audience */
-.audience{background:#fff}
-.audience-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
-.audience-card{padding:25px;border:1px solid var(--border);border-radius:20px;background:linear-gradient(145deg,#fff,#f8fbff);transition:.25s}
-.audience-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.audience-card i{font-size:23px;color:var(--blue);margin-bottom:15px}
-.audience-card h3{font-size:17px;margin:0 0 7px}
-.audience-card p{font-size:12px;color:var(--muted);margin:0}
-
-/* How */
-.how{background:var(--navy);color:#fff}
-.how .section-head p{color:#aebdd0}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.step{position:relative;text-align:center;padding:10px}
-.step-number{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#1769e0,#20b8d8);display:grid;place-items:center;margin:0 auto 15px;font-weight:900}
-.step h3{font-size:16px;margin:0 0 7px}
-.step p{font-size:12px;color:#9eafc3;margin:0}
-
-/* Why */
-.why{background:var(--bg)}
-.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.why-card{background:#fff;border:1px solid var(--border);padding:25px;border-radius:20px}
-.why-card i{font-size:22px;color:var(--blue);margin-bottom:15px}
-.why-card h3{margin:0 0 7px;font-size:16px}
-.why-card p{font-size:12px;color:var(--muted);margin:0}
-
-/* CTA */
-.cta{background:linear-gradient(120deg,#1769e0,#0b3d88);color:#fff;padding:60px 0}
-.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
-.cta h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:0 0 10px;font-weight:900}
-.cta p{margin:0;color:#d6e4f7}
-.cta-actions{display:flex;gap:10px;flex-wrap:wrap}
-
-/* Video */
-.video-box{background:#07152b;border-radius:24px;padding:8px;box-shadow:var(--shadow)}
-.video-inner{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#020812}
-video{width:100%;height:100%;object-fit:cover;display:block}
-.video-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.48);transition:.3s}
-.sound-btn{border:0;background:var(--gold);color:var(--navy);padding:17px 23px;border-radius:15px;font-weight:900;cursor:pointer;box-shadow:0 15px 35px rgba(0,0,0,.3)}
-.video-actions{text-align:center;margin-top:20px}
-
-/* FAQ */
-.faq{background:#fff}
-.faq-list{max-width:850px;margin:auto;display:grid;gap:10px}
-details{border:1px solid var(--border);border-radius:16px;padding:17px 19px;background:#fff}
-summary{cursor:pointer;font-weight:800;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";float:right;color:var(--blue);font-size:20px}
-details[open] summary:after{content:"−"}
-details p{color:var(--muted);font-size:13px;margin:12px 0 0}
-
-/* Contact */
-.contact{background:var(--bg)}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.contact-card{background:#fff;border:1px solid var(--border);border-radius:22px;padding:30px}
-.contact-row{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--border)}
-.contact-row:last-child{border-bottom:0}
-.contact-row i{width:42px;height:42px;border-radius:12px;background:#eaf3ff;color:var(--blue);display:grid;place-items:center;flex:0 0 42px}
-.contact-row h3{margin:0;font-size:14px}.contact-row p{margin:2px 0 0;color:var(--muted);font-size:13px}
-.map-card{min-height:100%;background:linear-gradient(145deg,#dcecff,#f6fbff);border:1px solid #cfe0f5;border-radius:22px;padding:30px;display:flex;flex-direction:column;justify-content:space-between}
-.map-visual{height:220px;border-radius:18px;background:
-radial-gradient(circle at 50% 50%,rgba(23,105,224,.24) 0 9%,transparent 10%),
-linear-gradient(35deg,transparent 46%,rgba(23,105,224,.12) 47% 49%,transparent 50%),
-linear-gradient(140deg,transparent 48%,rgba(22,165,106,.12) 49% 51%,transparent 52%),#edf5ff;display:grid;place-items:center}
-.map-pin{width:58px;height:58px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#1769e0;display:grid;place-items:center;box-shadow:0 14px 28px rgba(23,105,224,.3)}
-.map-pin i{color:#fff;transform:rotate(45deg)}
-
-/* Footer */
-footer{background:#061329;color:#fff;padding:50px 0 85px}
-.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}
-footer h3{font-size:15px;margin:0 0 15px}
-footer p,footer li{color:#91a4bb;font-size:12px}
-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-.footer-brand p{max-width:370px}
-.copyright{margin-top:35px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;gap:15px;color:#6f839b;font-size:11px}
-
-/* Floating actions */
-.float-wa{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#16a56a;color:#fff;display:grid;place-items:center;font-size:27px;z-index:900;box-shadow:0 14px 35px rgba(22,165,106,.35);animation:pulse 2.5s infinite}
-@keyframes pulse{0%,100%{box-shadow:0 14px 35px rgba(22,165,106,.35)}50%{box-shadow:0 14px 35px rgba(22,165,106,.35),0 0 0 10px rgba(22,165,106,.08)}}
-.bottom-nav{display:none}
-
-@media(max-width:950px){
- .nav-links,.nav-actions{display:none}.menu-btn{display:block}
- .hero-grid{grid-template-columns:1fr}.hero-panel{display:none}
- .services-grid{grid-template-columns:1fr 1fr}.audience-grid,.why-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}
- .cta-inner{flex-direction:column;text-align:center}.contact-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}
-}
-@media(max-width:650px){
- .container{width:min(100% - 24px,1180px)}
- .section{padding:68px 0}
- .navbar{height:68px}.mobile-menu{margin-top:0}
- .brand small{display:none}.logo{width:42px;height:42px}
- .hero{padding:116px 0 60px}.hero h1{font-size:43px}.hero-copy{font-size:15px}
- .hero-actions .btn{width:100%}.hero-points{gap:10px;justify-content:center}
- .trust-grid{grid-template-columns:1fr 1fr}.trust-item{border-bottom:1px solid var(--border)}.trust-item:nth-child(2){border-right:0}.trust-item:nth-child(3){border-bottom:0}.trust-item:nth-child(4){border-right:0;border-bottom:0}
- .services-grid{grid-template-columns:1fr}.service-list{grid-template-columns:1fr 1fr}
- .audience-grid,.why-grid,.steps{grid-template-columns:1fr}
- .cta{padding:45px 0}.cta-actions{width:100%}.cta-actions .btn{width:100%}
- .footer-grid{grid-template-columns:1fr}.copyright{flex-direction:column;text-align:center}
- .bottom-nav{display:flex;position:fixed;bottom:0;left:0;right:0;height:65px;background:rgba(7,21,43,.97);backdrop-filter:blur(14px);z-index:850;border-top:1px solid rgba(255,255,255,.1);justify-content:space-around}
- .bottom-nav a{color:#9fb0c8;font-size:10px;font-weight:700;text-align:center;padding:8px 10px}.bottom-nav i{display:block;font-size:17px;margin-bottom:3px}.bottom-nav a.active{color:#fff}
- .float-wa{right:15px;bottom:80px;width:54px;height:54px;font-size:24px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.float-wa{animation:none}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakthi Digital Net Center | Cuddalore | All Services Under One Roof</title>
+    <meta name="description" content="Sakthi Digital Net Center, Cuddalore - E-Sevai, Certificates, Aadhaar, PAN, TNEB, Xerox, Typing, Video Recording, Travel Booking. Fast, Affordable & Reliable Digital Services.">
+    <meta name="theme-color" content="#0a1628">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            950: '#060d1a',
+                            900: '#0a1628',
+                            800: '#0f2744',
+                            700: '#163556',
+                        },
+                        accent: {
+                            DEFAULT: '#f59e0b',
+                            light: '#fbbf24',
+                            dark: '#d97706',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        tamil: ['Noto Sans Tamil', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        * { font-family: 'Inter', system-ui, sans-serif; }
+        .tamil { font-family: 'Noto Sans Tamil', sans-serif; }
+        html { scroll-behavior: smooth; }
+        
+        .hero-bg {
+            background: 
+                radial-gradient(ellipse 80% 50% at 50% -20%, rgba(245, 158, 11, 0.15), transparent),
+                radial-gradient(ellipse 60% 40% at 80% 50%, rgba(59, 130, 246, 0.08), transparent),
+                linear-gradient(180deg, #060d1a 0%, #0a1628 50%, #0f2744 100%);
+        }
+        
+        .glass {
+            background: rgba(15, 39, 68, 0.6);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        
+        .glass-strong {
+            background: rgba(10, 22, 40, 0.85);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .card-lift {
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-lift:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.5);
+            border-color: rgba(245, 158, 11, 0.3);
+        }
+        
+        .service-row {
+            transition: all 0.2s ease;
+            border-radius: 8px;
+            padding: 6px 8px;
+            margin: 0 -8px;
+        }
+        .service-row:hover {
+            background: rgba(245, 158, 11, 0.1);
+            transform: translateX(4px);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.2s;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #f59e0b, #fbbf24);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+        .nav-link:hover::after { width: 100%; }
+        
+        .pulse-btn {
+            animation: pulse-ring 2.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5); }
+            50% { box-shadow: 0 0 0 12px rgba(34, 197, 94, 0); }
+        }
+        
+        .badge-hot {
+            animation: soft-blink 2s ease-in-out infinite;
+        }
+        @keyframes soft-blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .section-line {
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, #f59e0b, #fbbf24);
+            border-radius: 4px;
+            margin: 12px auto 0;
+        }
+        
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #ea580c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .float-wa {
+            transition: transform 0.3s ease;
+        }
+        .float-wa:hover {
+            transform: scale(1.1);
+        }
+    </style>
 </head>
+<body class="bg-brand-950 text-white antialiased">
 
-<body>
+    <!-- ========== NAVBAR ========== -->
+    <header class="fixed top-0 inset-x-0 z-50">
+        <div class="glass-strong">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-16 md:h-[72px]">
+                    <a href="#home" class="flex items-center gap-3 group">
+                        <div class="relative">
+                            <div class="w-11 h-11 md:w-12 md:h-12 rounded-full bg-gradient-to-br from-blue-500 via-blue-600 to-orange-500 p-[2px] shadow-lg group-hover:shadow-accent/30 transition">
+                                <div class="w-full h-full rounded-full bg-brand-900 flex items-center justify-center">
+                                    <span class="text-lg md:text-xl font-black gradient-text">SD</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-[15px] md:text-base font-bold tracking-tight leading-none">
+                                SAKTHI <span class="text-accent">DIGITAL</span>
+                            </div>
+                            <div class="text-[10px] md:text-xs text-gray-400 font-medium tracking-wide mt-0.5">NET CENTER · CUDDALORE</div>
+                        </div>
+                    </a>
 
-<header>
-  <div class="navbar">
-    <div class="container nav-inner">
-      <a class="brand" href="#home" aria-label="Sakthi Digital Net Center Home">
-        <div class="logo">SD</div>
-        <div><strong>SAKTHI DIGITAL</strong><small>NET CENTER · CUDDALORE</small></div>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#home">Home</a><a href="#services">Services</a><a href="#how">How It Works</a><a href="#why">Why Us</a><a href="#contact">Contact</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="btn btn-green" href="https://wa.me/917845456866" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-        <a class="btn btn-gold" href="tel:9360765048"><i class="fas fa-phone"></i> Call</a>
-      </div>
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
-    </div>
-  </div>
-  <div class="mobile-menu" id="mobileMenu">
-    <div class="container">
-      <a href="#home">Home</a><a href="#services">Services</a><a href="#how">How It Works</a><a href="#why">Why Us</a><a href="#video">Video</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
-      <div style="display:grid;gap:9px;margin-top:14px">
-        <a class="btn btn-green" href="https://wa.me/917845456866" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
-        <a class="btn btn-gold" href="tel:9360765048"><i class="fas fa-phone"></i> Call Now</a>
-      </div>
-    </div>
-  </div>
-</header>
+                    <nav class="hidden lg:flex items-center gap-8">
+                        <a href="#home" class="nav-link text-sm font-medium text-gray-300 hover:text-white">Home</a>
+                        <a href="#services" class="nav-link text-sm font-medium text-gray-300 hover:text-white">Services</a>
+                        <a href="#why-us" class="nav-link text-sm font-medium text-gray-300 hover:text-white">Why Us</a>
+                        <a href="#video" class="nav-link text-sm font-medium text-gray-300 hover:text-white">Video</a>
+                        <a href="#contact" class="nav-link text-sm font-medium text-gray-300 hover:text-white">Contact</a>
+                    </nav>
 
-<main>
-<section id="home" class="hero">
-  <div class="container hero-grid">
-    <div class="reveal">
-      <div class="eyebrow"><i class="fas fa-location-dot"></i> Cuddalore New Bus Stand</div>
-      <h1>Your Trusted<br><span>Digital Service Partner</span></h1>
-      <p class="tamil" style="color:#8fd5ff;font-weight:700;margin:0 0 8px">உங்கள் தேவைகள் அனைத்தும் ஒரே இடத்தில்</p>
-      <p class="hero-copy">Government services, certificates, business registrations, student support, printing, travel and everyday digital assistance — professionally handled under one roof.</p>
-      <div class="hero-actions">
-        <a class="btn btn-green" href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20help%20from%20Sakthi%20Digital%20Net%20Center" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Assistance on WhatsApp</a>
-        <a class="btn btn-light" href="#services"><i class="fas fa-grid-2"></i> Explore Services</a>
-      </div>
-      <div class="hero-points">
-        <span><i class="fas fa-circle-check"></i> Fast Assistance</span>
-        <span><i class="fas fa-circle-check"></i> Clear Guidance</span>
-        <span><i class="fas fa-circle-check"></i> Convenient Location</span>
-      </div>
-    </div>
+                    <div class="hidden md:flex items-center gap-3">
+                        <a href="https://wa.me/917845456866" target="_blank" rel="noopener"
+                           class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-400 text-white text-sm font-semibold px-4 py-2.5 rounded-full transition shadow-lg shadow-green-500/20">
+                            <i class="fab fa-whatsapp text-base"></i>
+                            78454 56866
+                        </a>
+                        <a href="tel:9360765048"
+                           class="inline-flex items-center gap-2 bg-accent hover:bg-accent-light text-brand-950 text-sm font-semibold px-4 py-2.5 rounded-full transition shadow-lg shadow-accent/20">
+                            <i class="fas fa-phone text-xs"></i>
+                            93607 65048
+                        </a>
+                    </div>
 
-    <div class="hero-panel reveal">
-      <div class="dashboard">
-        <div class="dashboard-top"><span>POPULAR DIGITAL SERVICES</span><span class="status"><i class="fas fa-circle" style="font-size:6px"></i> Ready to Assist</span></div>
-        <div class="service-mini-grid">
-          <div class="mini"><i class="fas fa-landmark"></i><b>Government & E-Sevai</b><small>Certificates • Aadhaar • PAN</small></div>
-          <div class="mini"><i class="fas fa-bolt"></i><b>TNEB Services</b><small>New connection assistance</small></div>
-          <div class="mini"><i class="fas fa-print"></i><b>Print & Xerox</b><small>Print • Scan • Bind • Laminate</small></div>
-          <div class="mini"><i class="fas fa-graduation-cap"></i><b>Student Support</b><small>Admissions • Projects • Resume</small></div>
-          <div class="mini"><i class="fas fa-briefcase"></i><b>Business Services</b><small>MSME • FSSAI • Registration</small></div>
-          <div class="mini"><i class="fas fa-plane"></i><b>Travel & Media</b><small>Bus • Flight • Audio • Video</small></div>
+                    <button id="menuBtn" class="lg:hidden w-10 h-10 flex items-center justify-center rounded-lg bg-white/5 hover:bg-white/10 transition" aria-label="Menu">
+                        <i class="fas fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
         </div>
-        <div class="hero-location"><i class="fas fa-map-pin"></i> No.5, Vaigai Complex, Cuddalore New Bus Stand, Cuddalore</div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section class="trust">
-  <div class="container trust-grid">
-    <div class="trust-item"><i class="fas fa-layer-group"></i><b>Multiple Services</b><span>One convenient center</span></div>
-    <div class="trust-item"><i class="fas fa-bolt"></i><b>Fast Assistance</b><span>Save your valuable time</span></div>
-    <div class="trust-item"><i class="fas fa-user-shield"></i><b>Customer Focused</b><span>Friendly digital guidance</span></div>
-    <div class="trust-item"><i class="fas fa-location-dot"></i><b>Cuddalore</b><span>New Bus Stand location</span></div>
-  </div>
-</section>
-
-<section id="services" class="section services-wrap">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow"><i class="fas fa-sparkles"></i> What We Offer</div>
-      <h2>Everything Digital. One Place.</h2>
-      <p>Find the service you need quickly. Search below or choose a category.</p>
-    </div>
-    <div class="search reveal">
-      <i class="fas fa-search"></i>
-      <input id="serviceSearch" type="search" placeholder="Search Aadhaar, PAN, certificate, printing, resume..." aria-label="Search services">
-    </div>
-
-    <div class="services-grid" id="serviceGrid">
-      <article class="service-card reveal" data-search="government e sevai income community nativity legal heir aadhaar pan passport voter ration smart card tneb police exam">
-        <div class="service-icon blue"><i class="fas fa-landmark"></i></div><h3>Government & E-Sevai</h3><p>Assistance for everyday government and online application services.</p>
-        <ul class="service-list"><li>E-Sevai Services</li><li>Income Certificate</li><li>Community Certificate</li><li>Nativity Certificate</li><li>Legal Heir Certificate</li><li>Aadhaar Card</li><li>PAN Card</li><li>Passport Apply</li><li>Voter ID</li><li>Ration Card</li><li>TN Smart Card</li><li>TNEB New Connection</li><li>Police Online Complaint</li><li>Government Exam Apply</li></ul>
-        <a class="service-cta" href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20Government%20%2F%20E-Sevai%20service%20assistance" target="_blank">Ask About This Service →</a>
-      </article>
-
-      <article class="service-card reveal" data-search="business msme fssai llr employment registration">
-        <div class="service-icon purple"><i class="fas fa-briefcase"></i></div><h3>Business & Registration</h3><p>Practical online support for registrations and business documentation.</p>
-        <ul class="service-list"><li>MSME Registration</li><li>FSSAI Registration</li><li>LLR / Driving Licence</li><li>Employment Registration</li><li>Quotation Preparation</li><li>Invoice Preparation</li><li>Bill Preparation</li></ul>
-        <a class="service-cta" href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20Business%20service%20assistance" target="_blank">Ask About This Service →</a>
-      </article>
-
-      <article class="service-card reveal" data-search="xerox print printing scan pdf email lamination spiral project binding rubber stamp quotation invoice bill">
-        <div class="service-icon green"><i class="fas fa-print"></i></div><h3>Printing & Documentation</h3><p>Clean, convenient document production for personal and professional needs.</p>
-        <ul class="service-list"><li>B/W Print Out</li><li>Colour Print Out</li><li>Xerox Single / Double</li><li>Scan to PDF / Email</li><li>Lamination</li><li>Spiral Binding</li><li>Project Binding</li><li>Rubber Stamp</li><li>Quotation / Invoice</li><li>Bill Preparation</li></ul>
-        <a class="service-cta" href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20Printing%20%2F%20Documentation%20service" target="_blank">Ask About This Service →</a>
-      </article>
-
-      <article class="service-card reveal" data-search="typing tamil english documents patta chitta pf resume application letter biodata invitation">
-        <div class="service-icon gold"><i class="fas fa-keyboard"></i></div><h3>Typing & Documents</h3><p>Professional help for typing, document preparation and personal paperwork.</p>
-        <ul class="service-list"><li>Tamil & English Typing</li><li>Document Preparation</li><li>Patta / Chitta Apply</li><li>PF Amount Claim</li><li>Resume Preparation</li><li>Application Letter</li><li>Invitation</li><li>Biodata</li></ul>
-        <a class="service-cta" href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20Typing%20%2F%20Document%20service" target="_blank">Ask About This Service →</a>
-      </article>
-
-      <article class="service-card reveal" data-search="education school college admission project ms word powerpoint excel assignment notes student">
-        <div class="service-icon cyan"><i class="fas fa-graduation-cap"></i></div><h3>Education & Student Support</h3><p>Useful digital support for school and college students and families.</p>
-        <ul class="service-list"><li>School Admissions</li><li>College Admissions</li><li>School Projects</li><li>College Projects</li><li>MS Word Projects</li><li>PowerPoint Projects</li><li>Excel Projects</li><li>Assignments / Notes</li><li>Government Exam Apply</li><li>Resume Preparation</li></ul>
-        <a class="service-cta" href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20Student%20service%20assistance" target="_blank">Ask About This Service →</a>
-      </article>
-
-      <article class="service-card reveal" data-search="travel bus flight ticket booking video audio recording online application media">
-        <div class="service-icon rose"><i class="fas fa-plane-departure"></i></div><h3>Travel & Media</h3><p>Convenient travel booking and digital recording services under one roof.</p>
-        <ul class="service-list"><li>Bus Ticket Booking</li><li>Flight Ticket Booking</li><li>Video Recording</li><li>Audio Recording</li><li>Online Applications</li></ul>
-        <a class="service-cta" href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20Travel%20%2F%20Media%20service" target="_blank">Ask About This Service →</a>
-      </article>
-    </div>
-    <p id="noResults" style="display:none;text-align:center;color:var(--muted);padding:30px">No matching service found. <a style="color:var(--blue);font-weight:800" href="https://wa.me/917845456866">Ask us on WhatsApp</a>.</p>
-  </div>
-</section>
-
-<section class="section audience">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow"><i class="fas fa-users"></i> Designed For You</div>
-      <h2>Digital Support for Everyday Life</h2>
-      <p>Whether you are a student, family, professional or business owner, start with the service you need.</p>
-    </div>
-    <div class="audience-grid">
-      <div class="audience-card reveal"><i class="fas fa-graduation-cap"></i><h3>Students</h3><p>Admissions, projects, assignments, typing, printing and resumes.</p></div>
-      <div class="audience-card reveal"><i class="fas fa-people-group"></i><h3>Families</h3><p>Certificates, Aadhaar, PAN, ration card and government assistance.</p></div>
-      <div class="audience-card reveal"><i class="fas fa-building"></i><h3>Businesses</h3><p>MSME, FSSAI, employment registration, quotations and invoices.</p></div>
-      <div class="audience-card reveal"><i class="fas fa-person-walking-luggage"></i><h3>Travelers</h3><p>Bus and flight ticket booking plus convenient online assistance.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="how" class="section how">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow" style="color:#79c9ff"><i class="fas fa-route"></i> Simple Process</div>
-      <h2>How It Works</h2>
-      <p>Getting digital assistance should be simple. We keep the process clear.</p>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><div class="step-number">01</div><h3>Choose Your Service</h3><p>Tell us what you need help with.</p></div>
-      <div class="step reveal"><div class="step-number">02</div><h3>Bring Your Documents</h3><p>Carry the required documents for your service.</p></div>
-      <div class="step reveal"><div class="step-number">03</div><h3>We Assist You</h3><p>We help with the relevant online process and documentation.</p></div>
-      <div class="step reveal"><div class="step-number">04</div><h3>Complete Your Request</h3><p>Get your processed document or application guidance.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="why" class="section why">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow"><i class="fas fa-award"></i> Our Promise</div>
-      <h2>Why Choose SAKTHI?</h2>
-      <p class="tamil">வேகமான • நம்பகமான • வாடிக்கையாளர் நட்பு சேவை</p>
-    </div>
-    <div class="why-grid">
-      <div class="why-card reveal"><i class="fas fa-bolt"></i><h3>Fast Assistance</h3><p>Efficient support to help you complete digital tasks with less hassle.</p></div>
-      <div class="why-card reveal"><i class="fas fa-wallet"></i><h3>Affordable Service</h3><p>Practical service options designed for everyday customers.</p></div>
-      <div class="why-card reveal"><i class="fas fa-clipboard-check"></i><h3>Careful Documentation</h3><p>We help check information and documents before submission.</p></div>
-      <div class="why-card reveal"><i class="fas fa-handshake"></i><h3>Customer First</h3><p>Friendly guidance for people who may find online processes confusing.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="cta">
-  <div class="container cta-inner reveal">
-    <div><h2>Need Help With a Digital Service?</h2><p>Tell us what you need. We will guide you to the right service.</p></div>
-    <div class="cta-actions">
-      <a class="btn btn-green" href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20help%20from%20Sakthi%20Digital%20Net%20Center" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
-      <a class="btn btn-gold" href="tel:9360765048"><i class="fas fa-phone"></i> 93607 65048</a>
-    </div>
-  </div>
-</section>
-
-<section id="video" class="section" style="background:#fff">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow"><i class="fas fa-play"></i> See Our Work</div>
-      <h2>SAKTHI in Action</h2>
-      <p>See our business video and get a feel for the services we provide.</p>
-    </div>
-    <div class="video-box reveal">
-      <div class="video-inner">
-        <video id="businessVideo" controls playsinline preload="metadata" loop>
-          <source src="business.mp4.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <div class="video-overlay" id="soundOverlay">
-          <button class="sound-btn" id="unmuteBtn"><i class="fas fa-volume-up"></i> Tap for Sound</button>
+        <div id="mobileMenu" class="mobile-menu fixed top-16 right-0 w-80 max-w-[85vw] h-[calc(100vh-4rem)] glass-strong border-l border-white/10 p-6 lg:hidden z-40 overflow-y-auto">
+            <nav class="flex flex-col gap-1">
+                <a href="#home" class="mobile-link px-4 py-3 rounded-xl text-base font-medium hover:bg-white/5 transition">Home</a>
+                <a href="#services" class="mobile-link px-4 py-3 rounded-xl text-base font-medium hover:bg-white/5 transition">Services</a>
+                <a href="#why-us" class="mobile-link px-4 py-3 rounded-xl text-base font-medium hover:bg-white/5 transition">Why Us</a>
+                <a href="#video" class="mobile-link px-4 py-3 rounded-xl text-base font-medium hover:bg-white/5 transition">Video</a>
+                <a href="#contact" class="mobile-link px-4 py-3 rounded-xl text-base font-medium hover:bg-white/5 transition">Contact</a>
+            </nav>
+            <div class="mt-8 space-y-3">
+                <a href="https://wa.me/917845456866" target="_blank" class="flex items-center justify-center gap-3 w-full bg-green-500 text-white font-semibold py-3.5 rounded-xl">
+                    <i class="fab fa-whatsapp text-xl"></i> WhatsApp Us
+                </a>
+                <a href="tel:9360765048" class="flex items-center justify-center gap-3 w-full bg-accent text-brand-950 font-semibold py-3.5 rounded-xl">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+            </div>
         </div>
-      </div>
-    </div>
-    <div class="video-actions">
-      <a class="btn btn-green" href="https://wa.me/917845456866?text=Hi%2C%20I%20watched%20your%20business%20video%20and%20need%20help" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Contact Us on WhatsApp</a>
-    </div>
-  </div>
-</section>
+    </header>
 
-<section id="faq" class="section faq">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow"><i class="fas fa-circle-question"></i> Need to Know?</div>
-      <h2>Frequently Asked Questions</h2>
-      <p>Quick answers before you visit or contact us.</p>
-    </div>
-    <div class="faq-list">
-      <details class="reveal"><summary>What services do you provide?</summary><p>We provide government and E-Sevai assistance, certificates, Aadhaar, PAN, TNEB services, printing, typing, education support, business registrations, travel booking and more.</p></details>
-      <details class="reveal"><summary>Where is SAKTHI DIGITAL NET CENTER located?</summary><p>We are at No.5, Vaigai Complex, Cuddalore New Bus Stand, Cuddalore, Tamil Nadu.</p></details>
-      <details class="reveal"><summary>Can I contact you on WhatsApp before visiting?</summary><p>Yes. Use the WhatsApp buttons on this website to tell us what service you need.</p></details>
-      <details class="reveal"><summary>Do I need to bring documents?</summary><p>Requirements vary by service. Contact us before visiting if you are unsure about the documents needed for your application.</p></details>
-      <details class="reveal"><summary>Do you provide student services?</summary><p>Yes. We provide admission application assistance, school and college project support, typing, printing, MS Word, PowerPoint, Excel and resume preparation.</p></details>
-    </div>
-  </div>
-</section>
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero-bg min-h-screen flex items-center pt-20 relative overflow-hidden">
+        <div class="absolute top-32 right-0 w-[500px] h-[500px] bg-accent/5 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-blue-600/5 rounded-full blur-[100px] pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 relative z-10 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                
+                <div class="text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 glass px-4 py-2 rounded-full text-sm mb-6">
+                        <i class="fas fa-map-marker-alt text-accent"></i>
+                        <span class="text-gray-300">No.5, Vaigai Complex, Cuddalore New Bus Stand</span>
+                    </div>
+                    
+                    <p class="tamil text-accent/90 text-sm md:text-base font-medium mb-4 tracking-wide">
+                        “உங்கள் தேவைகள் அனைத்தும் ஒரே இடத்தில்...”
+                    </p>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold leading-[1.1] tracking-tight mb-5">
+                        <span class="text-white">SAKTHI</span><br>
+                        <span class="gradient-text">DIGITAL NET CENTER</span>
+                    </h1>
+                    
+                    <p class="text-lg text-gray-400 max-w-md mx-auto lg:mx-0 mb-8 leading-relaxed">
+                        E-Sevai • Certificates • Aadhaar • PAN • TNEB • Xerox • Typing • Video Recording • Travel — Everything under one roof with speed & accuracy.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start mb-12">
+                        <a href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20help%20from%20Sakthi%20Digital%20Net%20Center"
+                           target="_blank" rel="noopener"
+                           class="inline-flex items-center justify-center gap-2.5 bg-green-500 hover:bg-green-400 text-white font-bold text-base px-7 py-4 rounded-2xl transition shadow-xl shadow-green-500/25">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                            Chat on WhatsApp
+                        </a>
+                        <a href="tel:9360765048"
+                           class="inline-flex items-center justify-center gap-2.5 glass hover:bg-white/10 text-white font-semibold text-base px-7 py-4 rounded-2xl transition border border-white/15">
+                            <i class="fas fa-phone text-sm"></i>
+                            Call 93607 65048
+                        </a>
+                    </div>
+                    
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-6 sm:gap-10">
+                        <div class="text-center min-w-[70px]">
+                            <div class="text-2xl sm:text-3xl font-bold text-accent">100%</div>
+                            <div class="text-xs text-gray-500 font-medium uppercase tracking-wider mt-1">Accurate</div>
+                        </div>
+                        <div class="text-center min-w-[70px]">
+                            <div class="text-2xl sm:text-3xl font-bold text-accent">Fast</div>
+                            <div class="text-xs text-gray-500 font-medium uppercase tracking-wider mt-1">Service</div>
+                        </div>
+                        <div class="text-center min-w-[70px]">
+                            <div class="text-2xl sm:text-3xl font-bold text-accent">Low</div>
+                            <div class="text-xs text-gray-500 font-medium uppercase tracking-wider mt-1">Price</div>
+                        </div>
+                        <div class="text-center min-w-[70px]">
+                            <div id="visitorCount" class="text-2xl sm:text-3xl font-bold text-green-400">—</div>
+                            <div class="text-xs text-gray-500 font-medium uppercase tracking-wider mt-1">Visitors</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hidden lg:grid grid-cols-2 gap-4">
+                    <div class="glass rounded-2xl p-5 card-lift">
+                        <div class="w-11 h-11 rounded-xl bg-blue-500/20 flex items-center justify-center mb-3">
+                            <i class="fas fa-file-certificate text-blue-400 text-lg"></i>
+                        </div>
+                        <h3 class="font-semibold text-base mb-1">E-Sevai & Certificates</h3>
+                        <p class="text-sm text-gray-400">Income, Community, Nativity, Legal Heir</p>
+                    </div>
+                    <div class="glass rounded-2xl p-5 card-lift mt-6">
+                        <div class="w-11 h-11 rounded-xl bg-amber-500/20 flex items-center justify-center mb-3">
+                            <i class="fas fa-bolt text-amber-400 text-lg"></i>
+                        </div>
+                        <h3 class="font-semibold text-base mb-1">TNEB New Connection</h3>
+                        <p class="text-sm text-gray-400">Electricity connection apply</p>
+                    </div>
+                    <div class="glass rounded-2xl p-5 card-lift">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-500/20 flex items-center justify-center mb-3">
+                            <i class="fas fa-print text-emerald-400 text-lg"></i>
+                        </div>
+                        <h3 class="font-semibold text-base mb-1">Xerox & Printing</h3>
+                        <p class="text-sm text-gray-400">Colour, Binding, Lamination</p>
+                    </div>
+                    <div class="glass rounded-2xl p-5 card-lift mt-6">
+                        <div class="w-11 h-11 rounded-xl bg-violet-500/20 flex items-center justify-center mb-3">
+                            <i class="fas fa-video text-violet-400 text-lg"></i>
+                        </div>
+                        <h3 class="font-semibold text-base mb-1">Video & Audio</h3>
+                        <p class="text-sm text-gray-400">Professional recording services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section id="contact" class="section contact">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow"><i class="fas fa-headset"></i> Get In Touch</div>
-      <h2>Let's Get Your Work Started</h2>
-      <p>Contact us or visit the center at Cuddalore New Bus Stand.</p>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-card reveal">
-        <div class="contact-row"><i class="fab fa-whatsapp"></i><div><h3>WhatsApp</h3><p><a style="color:var(--green);font-weight:800" href="https://wa.me/917845456866" target="_blank">78454 56866</a></p><p>Chat with us about your service.</p></div></div>
-        <div class="contact-row"><i class="fas fa-phone"></i><div><h3>Phone</h3><p><a style="color:var(--blue);font-weight:800" href="tel:9360765048">93607 65048</a></p><p>Call for assistance.</p></div></div>
-        <div class="contact-row"><i class="fas fa-location-dot"></i><div><h3>Address</h3><p>No.5, Vaigai Complex,<br>Cuddalore New Bus Stand,<br>Cuddalore, Tamil Nadu</p></div></div>
-      </div>
-      <div class="map-card reveal">
-        <div><span class="badge" style="background:#e7f1ff;color:var(--blue)"><i class="fas fa-location-dot"></i> Cuddalore Location</span><h3 style="font-size:27px;line-height:1.2;margin:16px 0 8px">Easy to Find.<br>Easy to Reach.</h3><p style="color:var(--muted);font-size:13px;margin:0">Visit us at Vaigai Complex, Cuddalore New Bus Stand.</p></div>
-        <div class="map-visual"><div class="map-pin"><i class="fas fa-location-dot"></i></div></div>
-        <a class="btn btn-primary" href="https://maps.google.com/?q=Vaigai+Complex+Cuddalore+New+Bus+Stand" target="_blank" rel="noopener"><i class="fas fa-diamond-turn-right"></i> Open Google Maps</a>
-      </div>
-    </div>
-  </div>
-</section>
-</main>
+    <!-- ========== SERVICES ========== -->
+    <section id="services" class="py-20 md:py-28 bg-brand-900 relative">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(245,158,11,0.04),_transparent_60%)] pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-14">
+                <p class="text-accent text-sm font-semibold uppercase tracking-widest mb-3">What We Offer</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Our Services</h2>
+                <div class="section-line"></div>
+                <p class="text-gray-400 mt-5 max-w-xl mx-auto text-[15px]">Complete digital solutions for government, business, education and travel needs in Cuddalore</p>
+            </div>
 
-<footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand"><a class="brand" href="#home"><div class="logo">SD</div><div><strong>SAKTHI DIGITAL</strong><small>NET CENTER · CUDDALORE</small></div></a><p style="margin-top:17px">Your trusted digital service partner for government, business, education, printing, travel and everyday online assistance.</p></div>
-      <div><h3>Quick Links</h3><ul><li><a href="#services">Services</a></li><li><a href="#how">How It Works</a></li><li><a href="#why">Why Choose Us</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></div>
-      <div><h3>Popular Services</h3><ul><li>Aadhaar & PAN</li><li>Certificates</li><li>TNEB Services</li><li>Printing & Xerox</li><li>Student Support</li><li>Business Registration</li></ul></div>
-    </div>
-    <div class="copyright"><span>© 2026 SAKTHI DIGITAL NET CENTER. All Rights Reserved.</span><span>Cuddalore New Bus Stand · Tamil Nadu</span></div>
-  </div>
-</footer>
+            <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-5 md:gap-6">
 
-<a class="float-wa" href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20help%20from%20Sakthi%20Digital%20Net%20Center" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <!-- Card 1 -->
+                <article class="glass rounded-2xl overflow-hidden card-lift flex flex-col">
+                    <div class="bg-gradient-to-r from-blue-600 to-blue-500 px-5 py-4 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-white/20 flex items-center justify-center">
+                            <i class="fas fa-landmark text-white"></i>
+                        </div>
+                        <h3 class="font-bold text-[15px] tracking-wide">GOVT ONLINE & E-SEVAI</h3>
+                    </div>
+                    <div class="p-5 flex-1">
+                        <ul class="space-y-1 text-[13.5px] text-gray-300">
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> E-Sevai Services</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Income Certificate</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Community Certificate</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Nativity Certificate</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Legal Heir Certificate</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Aadhaar Card</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> PAN Card</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Passport Apply</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Voter ID</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Ration Card – Name Add / Removal</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> TN Smart Card</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> TNEB New Connection</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Police Online Complaint</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> All Govt Exam Apply</li>
+                        </ul>
+                    </div>
+                </article>
 
-<nav class="bottom-nav" aria-label="Mobile quick navigation">
-  <a href="#home" class="active"><i class="fas fa-house"></i>Home</a>
-  <a href="#services"><i class="fas fa-grid-2"></i>Services</a>
-  <a href="https://wa.me/917845456866" target="_blank"><i class="fab fa-whatsapp"></i>WhatsApp</a>
-  <a href="tel:9360765048"><i class="fas fa-phone"></i>Call</a>
-</nav>
+                <!-- Card 2 -->
+                <article class="glass rounded-2xl overflow-hidden card-lift flex flex-col">
+                    <div class="bg-gradient-to-r from-fuchsia-600 to-purple-600 px-5 py-4 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-white/20 flex items-center justify-center">
+                            <i class="fas fa-briefcase text-white"></i>
+                        </div>
+                        <h3 class="font-bold text-[15px] tracking-wide">BUSINESS & REGISTRATION</h3>
+                    </div>
+                    <div class="p-5 flex-1">
+                        <ul class="space-y-1 text-[13.5px] text-gray-300">
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> MSME Registration</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> FSSAI Registration</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> LLR (Driving Licence)</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Employment Registration</li>
+                        </ul>
+                        <div class="mt-6 pt-4 border-t border-white/5 text-center">
+                            <span class="text-accent text-sm font-semibold">Grow Your Business Online</span>
+                        </div>
+                    </div>
+                </article>
 
-<script>
-const menuBtn=document.getElementById('menuBtn'), mobileMenu=document.getElementById('mobileMenu');
-menuBtn.addEventListener('click',()=>{mobileMenu.classList.toggle('open');menuBtn.setAttribute('aria-expanded',mobileMenu.classList.contains('open'));menuBtn.innerHTML=mobileMenu.classList.contains('open')?'<i class="fas fa-xmark"></i>':'<i class="fas fa-bars"></i>'});
-document.querySelectorAll('.mobile-menu a').forEach(a=>a.addEventListener('click',()=>{mobileMenu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.innerHTML='<i class="fas fa-bars"></i>'}));
+                <!-- Card 3 -->
+                <article class="glass rounded-2xl overflow-hidden card-lift flex flex-col">
+                    <div class="bg-gradient-to-r from-emerald-600 to-teal-500 px-5 py-4 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-white/20 flex items-center justify-center">
+                            <i class="fas fa-print text-white"></i>
+                        </div>
+                        <h3 class="font-bold text-[15px] tracking-wide">XEROX & PRINT OUT</h3>
+                    </div>
+                    <div class="p-5 flex-1">
+                        <ul class="space-y-1 text-[13.5px] text-gray-300">
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> B/W & Colour Print Out</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Xerox (Single & Double Side)</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Scan – PDF / Email</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Lamination</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Spiral Binding</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Project Binding</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Rubber Stamp</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Quotation / Invoice / Bill</li>
+                        </ul>
+                        <div class="mt-5 text-center">
+                            <span class="inline-block text-xs font-medium bg-emerald-500/15 text-emerald-400 px-3 py-1 rounded-full">Fast & Clear Print</span>
+                        </div>
+                    </div>
+                </article>
 
-// Service search
-const search=document.getElementById('serviceSearch'), cards=[...document.querySelectorAll('.service-card')], noResults=document.getElementById('noResults');
-search.addEventListener('input',e=>{
- const q=e.target.value.toLowerCase().trim(); let shown=0;
- cards.forEach(card=>{const ok=!q||card.dataset.search.includes(q);card.style.display=ok?'flex':'none';if(ok)shown++});
- noResults.style.display=shown?'none':'block';
-});
+                <!-- Card 4: UPDATED HEADING -->
+                <article class="glass rounded-2xl overflow-hidden card-lift flex flex-col">
+                    <div class="bg-gradient-to-r from-orange-600 to-amber-500 px-5 py-4 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-white/20 flex items-center justify-center">
+                            <i class="fas fa-keyboard text-white"></i>
+                        </div>
+                        <h3 class="font-bold text-[15px] tracking-wide">TYPING & DOCUMENT SERVICES</h3>
+                    </div>
+                    <div class="p-5 flex-1">
+                        <ul class="space-y-1 text-[13.5px] text-gray-300">
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Tamil & English Typing</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Documents Preparation</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Patta / Chitta Apply</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> PF Amount Claim</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Resume Preparation <span class="ml-1.5 text-[9px] font-bold bg-red-500 text-white px-1.5 py-0.5 rounded badge-hot">HOT</span></li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Application Letter</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Invitation, Biodata etc.</li>
+                        </ul>
+                        <div class="mt-5 text-center">
+                            <span class="inline-block text-xs font-medium bg-orange-500/15 text-orange-400 px-3 py-1 rounded-full">Accurate & Fast</span>
+                        </div>
+                    </div>
+                </article>
 
-// Reveal on scroll
-const revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');revealObserver.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+                <!-- Card 5 -->
+                <article class="glass rounded-2xl overflow-hidden card-lift flex flex-col">
+                    <div class="bg-gradient-to-r from-indigo-600 to-blue-500 px-5 py-4 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-white/20 flex items-center justify-center">
+                            <i class="fas fa-graduation-cap text-white"></i>
+                        </div>
+                        <h3 class="font-bold text-[15px] tracking-wide">EDUCATION & SUPPORT</h3>
+                    </div>
+                    <div class="p-5 flex-1">
+                        <ul class="space-y-1 text-[13.5px] text-gray-300">
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> School & College Admissions Apply</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> School & College Projects <span class="ml-1.5 text-[9px] font-bold bg-red-500 text-white px-1.5 py-0.5 rounded badge-hot">HOT</span></li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> MS Word, PowerPoint, Excel Projects</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Assignment / Notes</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Guidance for Students</li>
+                        </ul>
+                        <div class="mt-5 text-center">
+                            <span class="inline-block text-xs font-medium bg-blue-500/15 text-blue-400 px-3 py-1 rounded-full">Learn • Practice • Achieve</span>
+                        </div>
+                    </div>
+                </article>
 
-// Video overlay: browser-safe user initiated sound
-const video=document.getElementById('businessVideo'), overlay=document.getElementById('soundOverlay'), unmute=document.getElementById('unmuteBtn');
-if(video){
- unmute.addEventListener('click',()=>{video.muted=false;video.play().catch(()=>{});overlay.style.opacity='0';setTimeout(()=>overlay.style.display='none',250)});
- video.addEventListener('play',()=>{if(!video.muted)overlay.style.display='none'});
-}
+                <!-- Card 6 -->
+                <article class="glass rounded-2xl overflow-hidden card-lift flex flex-col">
+                    <div class="bg-gradient-to-r from-violet-600 to-purple-500 px-5 py-4 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-white/20 flex items-center justify-center">
+                            <i class="fas fa-plane-departure text-white"></i>
+                        </div>
+                        <h3 class="font-bold text-[15px] tracking-wide">TRAVEL & MEDIA SERVICES</h3>
+                    </div>
+                    <div class="p-5 flex-1">
+                        <ul class="space-y-1 text-[13.5px] text-gray-300">
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Bus Ticket Booking</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Flight Ticket Booking <span class="ml-1.5 text-[9px] font-bold bg-red-500 text-white px-1.5 py-0.5 rounded badge-hot">HOT</span></li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Video Recording</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> Audio Recording</li>
+                            <li class="service-row flex items-center gap-2.5"><i class="fas fa-check text-emerald-400 text-xs"></i> All Online Application</li>
+                        </ul>
+                        <div class="mt-5 text-center">
+                            <span class="inline-block text-xs font-medium bg-violet-500/15 text-violet-400 px-3 py-1 rounded-full">Travel Easy • Save Time</span>
+                        </div>
+                    </div>
+                </article>
 
-// Active mobile nav
-const sections=[...document.querySelectorAll('main section[id]')], bottomLinks=[...document.querySelectorAll('.bottom-nav a[href^="#"]')];
-window.addEventListener('scroll',()=>{
- let current='home'; sections.forEach(s=>{if(window.scrollY>=s.offsetTop-130)current=s.id});
- bottomLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current));
-});
-</script>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY US ========== -->
+    <section id="why-us" class="py-20 md:py-28 bg-brand-950 relative overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-accent/5 rounded-full blur-[100px] pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-14">
+                <p class="text-accent text-sm font-semibold uppercase tracking-widest mb-3">Our Promise</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Why Choose Us?</h2>
+                <div class="section-line"></div>
+                <p class="tamil text-gray-400 mt-5 text-base">வேகமாக • நம்பகமான • தரமான சேவை</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="glass rounded-2xl p-6 text-center card-lift">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-blue-500/15 flex items-center justify-center mb-4">
+                        <i class="fas fa-bolt text-2xl text-blue-400"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Fast Service</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Quick processing for all your government and digital needs</p>
+                </div>
+                <div class="glass rounded-2xl p-6 text-center card-lift">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-emerald-500/15 flex items-center justify-center mb-4">
+                        <i class="fas fa-rupee-sign text-2xl text-emerald-400"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Low Price</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Affordable rates without compromising on quality</p>
+                </div>
+                <div class="glass rounded-2xl p-6 text-center card-lift">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-500/15 flex items-center justify-center mb-4">
+                        <i class="fas fa-bullseye text-2xl text-amber-400"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">100% Accurate</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Error-free documentation and application support</p>
+                </div>
+                <div class="glass rounded-2xl p-6 text-center card-lift">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-violet-500/15 flex items-center justify-center mb-4">
+                        <i class="fas fa-handshake text-2xl text-violet-400"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Customer First</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Friendly service and complete support till the end</p>
+                </div>
+            </div>
+
+            <div class="mt-12 flex flex-wrap justify-center gap-3">
+                <span class="glass px-5 py-2.5 rounded-full text-sm font-medium flex items-center gap-2">
+                    <i class="fas fa-thumbs-up text-accent"></i> Simple
+                </span>
+                <span class="glass px-5 py-2.5 rounded-full text-sm font-medium flex items-center gap-2">
+                    <i class="fas fa-shield-alt text-emerald-400"></i> Safe
+                </span>
+                <span class="glass px-5 py-2.5 rounded-full text-sm font-medium flex items-center gap-2">
+                    <i class="fas fa-tachometer-alt text-blue-400"></i> Fast
+                </span>
+                <span class="glass px-5 py-2.5 rounded-full text-sm font-medium flex items-center gap-2">
+                    <i class="fas fa-check-double text-violet-400"></i> Reliable
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA BANNER ========== -->
+    <section class="py-14 bg-gradient-to-r from-accent-dark via-accent to-amber-400 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 text-center relative">
+            <h2 class="text-2xl md:text-3xl lg:text-4xl font-extrabold text-brand-950 mb-3 tracking-tight">
+                ALL YOUR NEEDS UNDER ONE ROOF
+            </h2>
+            <p class="text-brand-950/80 text-base md:text-lg mb-7 font-medium">
+                Visit us today at Cuddalore New Bus Stand — We are always here for you!
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                <a href="https://wa.me/917845456866" target="_blank" rel="noopener"
+                   class="inline-flex items-center justify-center gap-2 bg-white text-brand-950 font-bold text-base px-8 py-3.5 rounded-2xl hover:bg-gray-100 transition shadow-xl">
+                    <i class="fab fa-whatsapp text-green-500 text-xl"></i> WhatsApp Now
+                </a>
+                <a href="tel:9360765048"
+                   class="inline-flex items-center justify-center gap-2 bg-brand-950 text-white font-bold text-base px-8 py-3.5 rounded-2xl hover:bg-brand-900 transition shadow-xl">
+                    <i class="fas fa-phone"></i> Call: 93607 65048
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== VIDEO SECTION ========== -->
+    <section id="video" class="py-20 md:py-28 bg-brand-950 relative overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-accent/5 rounded-full blur-[100px] pointer-events-none"></div>
+        
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-12">
+                <p class="text-accent text-sm font-semibold uppercase tracking-widest mb-3">Watch Our Work</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Our Business Video</h2>
+                <div class="section-line"></div>
+                <p class="text-gray-400 mt-5 max-w-xl mx-auto text-[15px]">See how Sakthi Digital Net Center serves you with fast and reliable digital services</p>
+            </div>
+
+            <div class="glass rounded-2xl overflow-hidden shadow-2xl border border-white/10">
+                <div class="relative w-full" style="padding-top: 56.25%;">
+                    <video 
+                        id="businessVideo"
+                        class="absolute inset-0 w-full h-full object-cover"
+                        controls
+                        controlsList="nodownload noplaybackrate"
+                        disablePictureInPicture
+                        preload="auto"
+                        playsinline
+                        loop>
+                        <source src="business.mp4.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+
+                    <!-- Tap for Sound Overlay -->
+                    <div id="soundOverlay" class="absolute inset-0 z-10 flex items-center justify-center bg-black/50 cursor-pointer transition-opacity duration-300">
+                        <button id="unmuteBtn" class="flex flex-col items-center gap-3 bg-accent hover:bg-accent-light text-brand-950 font-bold px-8 py-5 rounded-2xl shadow-2xl transition transform hover:scale-105">
+                            <i class="fas fa-volume-up text-3xl"></i>
+                            <span class="text-base">Tap for Sound</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/917845456866?text=Hi%2C%20I%20watched%20your%20video%20and%20need%20help"
+                   target="_blank" rel="noopener"
+                   class="inline-flex items-center justify-center gap-2.5 bg-green-500 hover:bg-green-400 text-white font-bold px-7 py-3.5 rounded-2xl transition shadow-lg">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                    Contact Us on WhatsApp
+                </a>
+                <a href="tel:9360765048"
+                   class="inline-flex items-center justify-center gap-2.5 glass hover:bg-white/10 text-white font-semibold px-7 py-3.5 rounded-2xl border border-white/15 transition">
+                    <i class="fas fa-phone text-sm"></i>
+                    Call 93607 65048
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="py-20 md:py-28 bg-brand-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <p class="text-accent text-sm font-semibold uppercase tracking-widest mb-3">Get In Touch</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Contact Us</h2>
+                <div class="section-line"></div>
+                <p class="text-gray-400 mt-5">We're ready to help with any service you need</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5 mb-8">
+                <a href="https://wa.me/917845456866" target="_blank" rel="noopener"
+                   class="glass rounded-2xl p-7 text-center card-lift group">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-green-500 flex items-center justify-center mb-4 group-hover:scale-110 transition duration-300">
+                        <i class="fab fa-whatsapp text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-1">WhatsApp</h3>
+                    <p class="text-2xl font-extrabold text-green-400 tracking-tight">78454 56866</p>
+                    <p class="text-sm text-gray-500 mt-2">Chat with us instantly</p>
+                </a>
+                <a href="tel:9360765048"
+                   class="glass rounded-2xl p-7 text-center card-lift group">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-accent flex items-center justify-center mb-4 group-hover:scale-110 transition duration-300">
+                        <i class="fas fa-phone text-xl text-brand-950"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-1">Phone Call</h3>
+                    <p class="text-2xl font-extrabold text-accent tracking-tight">93607 65048</p>
+                    <p class="text-sm text-gray-500 mt-2">Call us anytime</p>
+                </a>
+            </div>
+
+            <div class="glass rounded-2xl p-8 text-center">
+                <div class="w-12 h-12 mx-auto rounded-xl bg-accent/15 flex items-center justify-center mb-4">
+                    <i class="fas fa-map-marker-alt text-accent text-xl"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-3">Visit Our Center</h3>
+                <p class="text-lg font-semibold text-white mb-1">Sakthi Digital Net Center</p>
+                <p class="text-gray-400 leading-relaxed">
+                    No.5, Vaigai Complex,<br>
+                    Cuddalore New Bus Stand,<br>
+                    Cuddalore, Tamil Nadu
+                </p>
+                <a href="https://maps.google.com/?q=Vaigai+Complex+Cuddalore+New+Bus+Stand"
+                   target="_blank" rel="noopener"
+                   class="inline-flex items-center gap-2 mt-5 text-sm font-semibold text-accent hover:text-accent-light transition">
+                    <i class="fas fa-directions"></i>
+                    Open in Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-brand-950 border-t border-white/5 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-orange-500 p-[2px]">
+                        <div class="w-full h-full rounded-full bg-brand-900 flex items-center justify-center">
+                            <span class="text-sm font-black gradient-text">SD</span>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="font-bold text-sm">Sakthi Digital Net Center</p>
+                        <p class="text-xs text-gray-500">Cuddalore New Bus Stand</p>
+                    </div>
+                </div>
+                <p class="text-gray-500 text-sm text-center">
+                    © 2026 Sakthi Digital Net Center. All Rights Reserved.
+                </p>
+                <div class="flex gap-3">
+                    <a href="https://wa.me/917845456866" target="_blank" rel="noopener"
+                       class="w-10 h-10 rounded-full bg-green-500/10 hover:bg-green-500 flex items-center justify-center transition">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="tel:9360765048"
+                       class="w-10 h-10 rounded-full bg-accent/10 hover:bg-accent hover:text-brand-950 flex items-center justify-center transition">
+                        <i class="fas fa-phone text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/917845456866?text=Hi%2C%20I%20need%20help%20from%20Sakthi%20Digital%20Net%20Center"
+       target="_blank" rel="noopener"
+       class="fixed bottom-6 right-6 z-50 float-wa pulse-btn w-14 h-14 md:w-16 md:h-16 bg-green-500 hover:bg-green-400 rounded-full flex items-center justify-center shadow-2xl shadow-green-500/40"
+       aria-label="WhatsApp">
+        <i class="fab fa-whatsapp text-2xl md:text-3xl text-white"></i>
+    </a>
+
+    <script>
+        // Mobile Menu
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const icon = menuBtn.querySelector('i');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('open');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('open');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            });
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+                mobileMenu.classList.remove('open');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            }
+        });
+
+        // Video: autoplay with sound attempt + Tap for Sound fallback
+        const video = document.getElementById('businessVideo');
+        const soundOverlay = document.getElementById('soundOverlay');
+        const unmuteBtn = document.getElementById('unmuteBtn');
+
+        if (video) {
+            // Disable right-click download
+            video.addEventListener('contextmenu', (e) => e.preventDefault());
+
+            // Try to autoplay WITH sound when section is visible
+            const tryPlayWithSound = () => {
+                video.muted = false;
+                const playPromise = video.play();
+                if (playPromise !== undefined) {
+                    playPromise.then(() => {
+                        // Success - playing with sound
+                        if (soundOverlay) soundOverlay.style.display = 'none';
+                    }).catch(() => {
+                        // Browser blocked sound autoplay - show Tap for Sound button
+                        video.muted = true;
+                        video.play().catch(() => {});
+                        if (soundOverlay) soundOverlay.style.display = 'flex';
+                    });
+                }
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        tryPlayWithSound();
+                    } else {
+                        video.pause();
+                    }
+                });
+            }, { threshold: 0.35 });
+
+            observer.observe(video);
+
+            // When user taps "Tap for Sound"
+            if (unmuteBtn) {
+                unmuteBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    video.muted = false;
+                    video.play().catch(() => {});
+                    if (soundOverlay) {
+                        soundOverlay.style.opacity = '0';
+                        setTimeout(() => { soundOverlay.style.display = 'none'; }, 300);
+                    }
+                });
+            }
+
+            // Also allow clicking anywhere on overlay
+            if (soundOverlay) {
+                soundOverlay.addEventListener('click', () => {
+                    video.muted = false;
+                    video.play().catch(() => {});
+                    soundOverlay.style.opacity = '0';
+                    setTimeout(() => { soundOverlay.style.display = 'none'; }, 300);
+                });
+            }
+        }
+
+        // Visitor Counter (CountAPI - free)
+        async function updateVisitorCount() {
+            try {
+                const res = await fetch('https://countapi.mileshilliard.com/api/v1/hit/sakthi-digital-net-center-visits');
+                const data = await res.json();
+                const el = document.getElementById('visitorCount');
+                if (el && data.value !== undefined) {
+                    el.textContent = Number(data.value).toLocaleString();
+                }
+            } catch (e) {
+                // Fallback if API fails
+                const el = document.getElementById('visitorCount');
+                if (el) el.textContent = '—';
+            }
+        }
+        updateVisitorCount();
+    </script>
 </body>
 </html>
